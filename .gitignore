@@ -1,0 +1,16 @@
+# Build & simulation outputs
+sim/*.vvp
+sim/*.vcd
+sim/obj_tb/
+sim/obj_demo/
+obj_dir/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
